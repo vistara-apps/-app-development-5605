@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: hsl(210 20% 98%);
+  --accent: hsl(300 100% 45%);
+  --primary: hsl(204 100% 45%);
+  --surface: hsl(210 20% 100%);
+  --text-primary: hsla(210 10% 15% / 1);
+  --text-secondary: hsla(210 10% 35% / 1);
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #e879f9 0%, #3b82f6 100%);
+}
+
+.pet-card-bg {
+  background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%);
+}
